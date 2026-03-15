@@ -1,2 +1,2 @@
 # demo
-Practice of github commands:
+Practice of github commands for practice:
